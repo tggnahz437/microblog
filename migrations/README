@@ -1,1 +1,15 @@
-Single-database configuration for Flask.
+# Microblog
+
+A web-based application built with python and Flask, supports user accounts, post creations, and social interactions.
+
+## Tech Stack
+- **Backend:** Python, Flask
+- **Database:** SQLite
+- **ORM:** SQLAlchemy
+- **Database Migration:** Flask-Migrate (Alembic)
+- **Frontend:** HTML, Jinja2 Templates, CSS
+- **Version Control:** Git, Github
+
+## Techstack
+
+### Implemented
